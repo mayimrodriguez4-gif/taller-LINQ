@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="EscuelaDB" Class="DataClassesDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=DESKTOP-5LHF5LP;Initial Catalog=EscuelaDB;Integrated Security=True;Encrypt=True;Trust Server Certificate=True" SettingsObjectName="tallerLINQ_HyM.Properties.Settings" SettingsPropertyName="EscuelaDBConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.Estudiantes" Member="Estudiantes">
+    <Type Name="Estudiantes">
+      <Column Name="Id" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="Nombre" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Edad" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+</Database>

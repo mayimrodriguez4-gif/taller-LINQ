@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hidekel\\Desktop\\Archivos\\Programar\\tallerLINQ_HyM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D9DC5E89-C80B-40B4-A2F7-782E7B003B4E}|tallerLINQ_HyM\\tallerLINQ_HyM.csproj|c:\\users\\hidekel\\desktop\\archivos\\programar\\tallerlinq_hym\\tallerlinq_hym\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9DC5E89-C80B-40B4-A2F7-782E7B003B4E}|tallerLINQ_HyM\\tallerLINQ_HyM.csproj|solutionrelative:tallerlinq_hym\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9DC5E89-C80B-40B4-A2F7-782E7B003B4E}|tallerLINQ_HyM\\tallerLINQ_HyM.csproj|C:\\Users\\Hidekel\\Desktop\\Archivos\\Programar\\tallerLINQ_HyM\\tallerlinq_hym\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9DC5E89-C80B-40B4-A2F7-782E7B003B4E}|tallerLINQ_HyM\\tallerLINQ_HyM.csproj|solutionrelative:tallerlinq_hym\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9DC5E89-C80B-40B4-A2F7-782E7B003B4E}|tallerLINQ_HyM\\tallerLINQ_HyM.csproj|c:\\users\\hidekel\\desktop\\archivos\\programar\\tallerlinq_hym\\tallerlinq_hym\\dataclasses.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|",
+      "RelativeMoniker": "D:0:0:{D9DC5E89-C80B-40B4-A2F7-782E7B003B4E}|tallerLINQ_HyM\\tallerLINQ_HyM.csproj|solutionrelative:tallerlinq_hym\\dataclasses.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9DC5E89-C80B-40B4-A2F7-782E7B003B4E}|tallerLINQ_HyM\\tallerLINQ_HyM.csproj|c:\\users\\hidekel\\desktop\\archivos\\programar\\tallerlinq_hym\\tallerlinq_hym\\dataclasses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9DC5E89-C80B-40B4-A2F7-782E7B003B4E}|tallerLINQ_HyM\\tallerLINQ_HyM.csproj|solutionrelative:tallerlinq_hym\\dataclasses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DataClasses.cs",
+              "DocumentMoniker": "C:\\Users\\Hidekel\\Desktop\\Archivos\\Programar\\tallerLINQ_HyM\\tallerLINQ_HyM\\DataClasses.cs",
+              "RelativeDocumentMoniker": "tallerLINQ_HyM\\DataClasses.cs",
+              "ToolTip": "C:\\Users\\Hidekel\\Desktop\\Archivos\\Programar\\tallerLINQ_HyM\\tallerLINQ_HyM\\DataClasses.cs",
+              "RelativeToolTip": "tallerLINQ_HyM\\DataClasses.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T23:46:02.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataClasses.dbml",
+              "DocumentMoniker": "C:\\Users\\Hidekel\\Desktop\\Archivos\\Programar\\tallerLINQ_HyM\\tallerLINQ_HyM\\DataClasses.dbml",
+              "RelativeDocumentMoniker": "tallerLINQ_HyM\\DataClasses.dbml",
+              "ToolTip": "C:\\Users\\Hidekel\\Desktop\\Archivos\\Programar\\tallerLINQ_HyM\\tallerLINQ_HyM\\DataClasses.dbml",
+              "RelativeToolTip": "tallerLINQ_HyM\\DataClasses.dbml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001722|",
+              "WhenOpened": "2025-11-21T23:27:32.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Estudiante.cs",
+              "DocumentMoniker": "C:\\Users\\Hidekel\\Desktop\\Archivos\\Programar\\tallerLINQ_HyM\\tallerLINQ_HyM\\Estudiante.cs",
+              "RelativeDocumentMoniker": "tallerLINQ_HyM\\Estudiante.cs",
+              "ToolTip": "C:\\Users\\Hidekel\\Desktop\\Archivos\\Programar\\tallerLINQ_HyM\\tallerLINQ_HyM\\Estudiante.cs",
+              "RelativeToolTip": "tallerLINQ_HyM\\Estudiante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T16:35:47.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Hidekel\\Desktop\\Archivos\\Programar\\tallerLINQ_HyM\\tallerLINQ_HyM\\Program.cs",
+              "RelativeDocumentMoniker": "tallerLINQ_HyM\\Program.cs",
+              "ToolTip": "C:\\Users\\Hidekel\\Desktop\\Archivos\\Programar\\tallerLINQ_HyM\\tallerLINQ_HyM\\Program.cs",
+              "RelativeToolTip": "tallerLINQ_HyM\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI0AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T01:40:57.397Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

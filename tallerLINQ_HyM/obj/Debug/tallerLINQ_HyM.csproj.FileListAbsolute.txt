@@ -1,0 +1,8 @@
+C:\Users\Hidekel\Desktop\Archivos\Programar\tallerLINQ_HyM\tallerLINQ_HyM\bin\Debug\tallerLINQ_HyM.exe.config
+C:\Users\Hidekel\Desktop\Archivos\Programar\tallerLINQ_HyM\tallerLINQ_HyM\bin\Debug\tallerLINQ_HyM.exe
+C:\Users\Hidekel\Desktop\Archivos\Programar\tallerLINQ_HyM\tallerLINQ_HyM\bin\Debug\tallerLINQ_HyM.pdb
+C:\Users\Hidekel\Desktop\Archivos\Programar\tallerLINQ_HyM\tallerLINQ_HyM\obj\Debug\tallerLINQ_HyM.csproj.AssemblyReference.cache
+C:\Users\Hidekel\Desktop\Archivos\Programar\tallerLINQ_HyM\tallerLINQ_HyM\obj\Debug\tallerLINQ_HyM.csproj.CoreCompileInputs.cache
+C:\Users\Hidekel\Desktop\Archivos\Programar\tallerLINQ_HyM\tallerLINQ_HyM\obj\Debug\tallerLINQ_HyM.exe
+C:\Users\Hidekel\Desktop\Archivos\Programar\tallerLINQ_HyM\tallerLINQ_HyM\obj\Debug\tallerLINQ_HyM.pdb
+C:\Users\Hidekel\Desktop\Archivos\Programar\tallerLINQ_HyM\tallerLINQ_HyM\obj\Debug\tallerLINQ_HyM.exe.config
